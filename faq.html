@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="DL.jpg">
+  <title>Log-FAQ</title>
+  <style>
+    body {
+  background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('abcc.jpg');
+  background-size: cover;         /* Cover full screen */
+  background-repeat: no-repeat;   /* Prevent repeating */
+  background-attachment: fixed;   /* Keep it fixed while scrolling */
+  overflow-y: auto;  
+  overflow-x: hidden;               /* Allow page scroll */
+  margin: 0;
+  padding: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+   
+    h1,p,h2{
+      color: #fff; /* Set text color to white */
+    }
+  </style>
+  <style>
+
+    p{
+margin-left: 370px;
+font-size: 20px;
+margin-top: 50px;
+margin-bottom: 45px;
+width: 700px;
+text-align: center;
+    }
+
+a{
+color: white;
+text-decoration: none;
+}
+h2{
+position: relative;
+left: 100px;
+}
+.threee{
+    color: #009688;
+    margin-left: 350px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+.question-box {
+    position: relative; /* Make the container position relative */
+    background-color:rgba(3, 3, 3, 0.2);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow to contain the "+" */
+}
+
+.plus {
+    position: absolute; /* Position the "+" absolutely */
+    top: 15px; /* Adjust as needed */
+    right: 10px; /* Adjust as needed */
+    background-color:  #009688;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.answer {
+    display: none;
+    color: white;
+    margin-top: 20px; /* Add margin for spacing */
+    font-size: 20px;
+}
+
+.answer ul {
+    list-style-type: disc; /* Set bullet point style */
+    padding-left: 20px; /* Add indentation for bullet points */
+}
+
+.answer li {
+    margin-bottom: 8px; /* Add margin between list items */
+}
+.question{
+    color:  #009688;
+    font-size: 30px;
+}
+
+.question-box2 {
+    position: relative; /* Make the container position relative */
+    background-color:rgba(3, 3, 3, 0.2);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow to contain the "+" */
+}
+
+.plus2 {
+    position: absolute; /* Position the "+" absolutely */
+    top: 15px; /* Adjust as needed */
+    right: 10px; /* Adjust as needed */
+    background-color:  #009688;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.answer2 {
+    display: none;
+    color: white;
+    margin-top: 20px;
+ /* Add margin for spacing */
+    font-size: 20px;
+}
+.question2{
+    color: white;
+    font-size: 30px;
+}
+
+.question-box3 {
+    position: relative; /* Make the container position relative */
+    background-color:rgba(3, 3, 3, 0.2);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow to contain the "+" */
+}
+
+.plus3 {
+    position: absolute; /* Position the "+" absolutely */
+    top: 15px; /* Adjust as needed */
+    right: 10px; /* Adjust as needed */
+    background-color:  #009688;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.answer3 {
+    display: none;
+    color: white;
+    margin-top: 20px; /* Add margin for spacing */
+    font-size: 20px;
+}
+
+.answer3 ul {
+    list-style-type: disc; /* Set bullet point style */
+    padding-left: 20px; /* Add indentation for bullet points */
+}
+
+.answer3 li {
+    margin-bottom: 8px; /* Add margin between list items */
+}
+.question3{
+    color: white;
+    font-size: 30px;
+}
+
+
+.question-box4{
+    position: relative; /* Make the container position relative */
+    background-color:rgba(3, 3, 3, 0.2);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow to contain the "+" */
+}
+
+.plus4 {
+    position: absolute; /* Position the "+" absolutely */
+    top: 15px; /* Adjust as needed */
+    right: 10px; /* Adjust as needed */
+    background-color:  #009688;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.answer4 {
+    display: none;
+    color: white;
+    margin-top: 20px; /* Add margin for spacing */
+    font-size: 20px;
+}
+
+.answer4 ul {
+    list-style-type: disc; /* Set bullet point style */
+    padding-left: 20px; /* Add indentation for bullet points */
+    font-size: 20px;
+}
+
+.answer4 li {
+    margin-bottom: 8px; /* Add margin between list items */
+}
+.question4{
+    color:  #009688;
+    font-size: 30px;
+}
+.question-box5{
+    position: relative; /* Make the container position relative */
+    background-color:rgba(3, 3, 3, 0.2);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow to contain the "+" */
+}
+
+.plus5 {
+    position: absolute; /* Position the "+" absolutely */
+    top: 15px; /* Adjust as needed */
+    right: 10px; /* Adjust as needed */
+    background-color:  #009688;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.answer5{
+    display: none;
+    color: white;
+    margin-top: 20px; /* Add margin for spacing */
+    font-size: 20px;
+}
+
+.answer5 ul {
+    list-style-type: disc; /* Set bullet point style */
+    padding-left: 20px; /* Add indentation for bullet points */
+}
+
+.answer5 li {
+    margin-bottom: 8px; /* Add margin between list items */
+}
+.question5{
+    color: white;
+    font-size: 30px;
+}
+
+.question-box6{
+    position: relative; /* Make the container position relative */
+    background-color:rgba(3, 3, 3, 0.2);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow to contain the "+" */
+}
+
+.plus6 {
+    position: absolute; /* Position the "+" absolutely */
+    top: 15px; /* Adjust as needed */
+    right: 10px; /* Adjust as needed */
+    background-color:  #009688;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.answer6{
+    display: none;
+    color: white;
+    margin-top: 20px; /* Add margin for spacing */
+    font-size: 20px;
+}
+.answer6 a{
+    text-decoration: none;
+    color:  #009688;
+}
+
+.answer6 ul {
+    list-style-type: disc; /* Set bullet point style */
+    padding-left: 20px; /* Add indentation for bullet points */
+}
+
+.answer6 li {
+    margin-bottom: 8px; /* Add margin between list items */
+}
+.question6{
+    color:  #009688;
+    font-size: 30px;
+}
+.three{
+display: flex;
+justify-content: space-between;
+
+}
+.three h1{
+  font-size: 38px;
+  margin-left: 20px;
+  margin-top: 15px;
+}
+.three ul li{
+display: inline-block;
+margin-right: 30px;
+position: relative;
+margin-top: 20px;
+}
+.three ul{
+margin-right: 10px;
+font-size: 25px;
+margin-right: 1px;
+margin-top: 9px;
+}
+.three ul li::after{
+height:3px;
+width: 0%;
+background: #009688;
+position: absolute;
+left: -1px;
+content: '';
+bottom: 0;
+transition: 0.5s;
+}
+.three ul li:hover::after{
+width: 100%;
+}
+
+</style>
+</head>
+<body>
+    <div class="three">
+        <h1>LOGIDEFEND</h1>
+        <ul>
+            <li class="cd"><a href="home.html">HOME</a></li>
+            <li class="cd"><a href="about.html">ABOUT</a></li>
+            <li class="ef"><a href="faq.html">FAQ's</a></li>
+            <li class="gh"><a href="contact.html">CONTACT US</a></li>
+            </ul>
+    </div>
+    <div class="threee">
+        <h1>FREQUENTLY ASKED QUESTIONS</h1>
+    </div>
+    <div class="question-box2" onclick="toggleAnswer2()">
+        <div class="question2">What is LogiDefend?</div>
+        <div class="plus2" id="plus2">+</div>
+        <div class="answer2" id="answer2">
+        LogiDefend is an intelligent log monitoring and threat detection platform that uses machine learning to analyze real-time and stored logs, detect anomalies, and summarize data into actionable insights.</p>
+        </div>
+    </div>
+    <div class="question-box" onclick="toggleAnswer()">
+        <div class="question">What types of threats can LogiDefend detect?</div>
+        <div class="plus" id="plus">+</div>
+        <div class="answer" id="answer">
+        LogiDefend can detect insider threats, ransomware activity, brute force attempts, access breaches, suspicious logins, and unusual behavior patterns.</p>
+        </ul>
+          </div>
+    </div>
+    <div class="question-box3" onclick="toggleAnswer3()">
+        <div class="question3">Is LogiDefend free to use?</div>
+        <div class="plus3" id="plus3">+</div>
+        <div class="answer3" id="answer3">
+        Yes, LogiDefend is available as an academic and research-oriented project, free for learning and experimentation purposes.</p></div>   
+    </div>
+<div class="question-box4" onclick="toggleAnswer4()">
+    <div class="question4">How accurate is LogiDefend in detecting anomalies?</div>
+    <div class="plus4" id="plus4">+</div>
+    <div class="answer4" id="answer4">
+    LogiDefend applies machine learning models to achieve high accuracy in anomaly detection, continuously improving through log analysis and behavior learning.</p>
+    </div>
+</div>  
+
+<div class="question-box5" onclick="toggleAnswer5()">
+    <div class="question5">Does LogiDefend support real-time log summarization?</div>
+    <div class="plus5" id="plus5">+</div>
+    <div class="answer5" id="answer5">
+     Yes, LogiDefend summarizes large-scale log streams in real time, helping security teams quickly understand critical issues without reading raw logs.</p>   
+    </div> 
+</div> 
+
+<div class="question-box6" onclick="toggleAnswer6()">
+    <div class="question6">I am a LogiDefend user and my question wasn't listed. How can I contact LogiDefend Team?</div>
+    <div class="plus6" id="plus6">+</div>
+    <div class="answer6" id="answer6">
+    You can reach out to the LogiDefend team via the contact form on our website
+    </div>  
+</div> 
+</div>
+<script>
+    function toggleAnswer() {
+        var answer = document.getElementById("answer");
+        var plus = document.getElementById("plus");
+
+        if (answer.style.display === "none") {
+            answer.style.display = "block";
+            plus.innerHTML = "-";
+        } else {
+            answer.style.display = "none";
+            plus.innerHTML = "+";
+        }
+    }
+    function toggleAnswer2() {
+        var answer = document.getElementById("answer2");
+        var plus = document.getElementById("plus2");
+
+        if (answer.style.display === "none") {
+            answer.style.display = "block";
+            plus.innerHTML = "-";
+        } else {
+            answer.style.display = "none";
+            plus.innerHTML = "+";
+        }
+    }
+    function toggleAnswer3() {
+        var answer = document.getElementById("answer3");
+        var plus = document.getElementById("plus3");
+
+        if (answer.style.display === "none") {
+            answer.style.display = "block";
+            plus.innerHTML = "-";
+        } else {
+            answer.style.display = "none";
+            plus.innerHTML = "+";
+        }
+    }
+    function toggleAnswer4() {
+        var answer = document.getElementById("answer4");
+        var plus = document.getElementById("plus4");
+    
+        if (answer.style.display === "none") {
+            answer.style.display = "block";
+            plus.innerHTML = "-";
+        } else {
+            answer.style.display = "none";
+            plus.innerHTML = "+";
+        }
+    }
+    function toggleAnswer5() {
+        var answer = document.getElementById("answer5");
+        var plus = document.getElementById("plus5");
+    
+        if (answer.style.display === "none") {
+            answer.style.display = "block";
+            plus.innerHTML = "-";
+        } else {
+            answer.style.display = "none";
+            plus.innerHTML = "+";
+        }
+    }
+    function toggleAnswer6() {
+        var answer = document.getElementById("answer6");
+        var plus = document.getElementById("plus6");
+    
+        if (answer.style.display === "none") {
+            answer.style.display = "block";
+            plus.innerHTML = "-";
+        } else {
+            answer.style.display = "none";
+            plus.innerHTML = "+";
+        }
+    }
+</script>
+</body>
+</html>

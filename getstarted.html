@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="DL.jpg">
+  <title>Log-GETSTARTED</title>
+  <style>
+    body {
+  background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('abcc.jpg');
+  background-size: cover;         /* Cover full screen */
+  background-repeat: no-repeat;   /* Prevent repeating */
+  background-attachment: fixed;   /* Keep it fixed while scrolling */
+  overflow-y: auto;  
+  overflow-x: hidden;               /* Allow page scroll */
+  margin: 0;
+  padding: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+   
+    h1,p,h2{
+      color: #fff; /* Set text color to white */
+    }
+  </style>
+  <style>
+
+.one{
+font-size: 30px;
+margin-left: 270px;
+margin-top: 130px;
+}
+a{
+color: white;
+text-decoration: none;
+}
+h2{
+position: relative;
+left: 100px;
+}
+.three{
+display: flex;
+justify-content: space-between;
+
+}
+.three h1{
+  font-size: 38px;
+  margin-left: 20px;
+  margin-top: 15px;
+}
+.three ul li{
+display: inline-block;
+margin-right: 30px;
+position: relative;
+margin-top: 20px;
+}
+.three ul{
+margin-right: 10px;
+font-size: 25px;
+margin-right: 1px;
+margin-top: 9px;
+}
+
+.three ul li::after{
+height:3px;
+width: 0%;
+background: #009688;
+position: absolute;
+left: -1px;
+content: '';
+bottom: 0;
+transition: 0.5s;
+}
+.three ul li:hover::after{
+width: 100%;
+}
+.two{
+margin-left: 410px;
+margin-bottom: -55px;
+
+}
+.two button {
+    width: 200px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20px 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid grey;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(to right, #009688 50%, transparent 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: background-position 0.5s;
+}
+
+.two button:hover {
+    background-position: left bottom;
+    color: white; 
+}
+
+.four p{
+  color: #00d9ff;;
+  margin-top: 100px;
+  font-size: 60px;
+  margin-left: 300px;
+
+}
+
+.five p{
+   font-size: 40px;
+   margin-left: 30px;
+   margin-top: 100px;
+}
+
+.seventeen{
+    margin-left: 480px;
+    margin-top: -80px;
+    position: relative;
+    z-index: 1.5; /
+}
+.eighteen{
+  font-size: 20px;
+  margin-left: -1600px;
+  text-align: center;
+  margin-top: -55px; 
+  position: relative;
+  z-index: 2; /
+  }
+
+
+.eighteen button{
+  background-color: #009688;
+  margin-left: 1320px;
+  border-radius: 10px;
+  padding-left: 50px;
+  padding-right: 50px;
+  justify-content: center;
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  .spinner {
+    width: 50px;
+    height: 50px;
+    border: 3px solid #009688;
+    border-top: 3px solid transparent;
+    border-radius: 50%;
+    animation: spin 2s linear infinite;
+    margin: 0 auto;
+    margin-top: 20px;
+  }
+   .dashboard {
+      display: grid;
+      margin-left: 350px;
+      grid-template-columns: repeat(3, 250px);
+      grid-gap: 20px;
+    }
+    .card {
+      background: #009688;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+    }
+    .card:hover {
+      background: #2c2c2c;
+      transform: scale(1.05);
+    }
+    #details {
+      margin-top: 50px;
+      margin-left: 350px;
+      margin-bottom: 20px;
+      padding: 5px;
+      width: 50%;
+      background: rgba(3, 3, 3, 0.4);
+      border-radius: 1px;
+      min-height: 10px;
+      text-align: left;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+    }
+    .highlight {
+      color: #ff4444;
+      font-weight: bold;
+    }
+    #details li,#liveData li {
+  color: white;       /* Makes list items white */
+  font-size: 18px;    /* (Optional) make it clearer */
+  margin: 5px 0;      /* (Optional) spacing between items */
+}
+</style>
+</head>
+<body>
+   
+
+    <div class="three">
+        <h1>LOGIDEFEND</h1>
+        <ul>
+            <li class="cd"><a href="home.html">HOME</a></li>
+            <li class="cd"><a href="about.html">ABOUT</a></li>
+            <li class="ef"><a href="faq.html">FAQ's</a></li>
+            <li class="gh"><a href="contact.html">CONTACT US</a></li>
+            </ul>
+          </div>
+          <div class="four">
+            <p>LOG MONITORING DASHBOARD</p>
+          </div>
+          
+  <div class="dashboard">
+    <div class="card" onclick="showDetails(1)">1. Log Ingestion</div>
+    <div class="card" onclick="showDetails(2)">2. Real-Time ML Monitoring</div>
+    <div class="card" onclick="showDetails(3)">3. Threat Detection & Decision Logic</div>
+    <div class="card" onclick="showDetails(4)">4. Alerting & Notification</div>
+    <div class="card" onclick="showDetails(5)">5. Threat & Detection</div>
+    <div class="card" onclick="showSummarization()">6. Real-Time Summarization</div>
+  </div>
+
+  <div id="details">
+    <h2></h2>
+  </div>
+
+  <script>
+    function showDetails(step) {
+      let details = document.getElementById("details");
+      let text = "";
+
+      switch(step) {
+        case 1:
+          text = "<h2>Log Ingestion</h2><p>Continuous log collection from agents, servers, and pipelines.</p><p class='highlight'>Sample Logs:</p><ul><li>192.168.0.1 - Failed login</li><li>10.0.0.5 - API request timeout</li><li>172.16.0.9 - Privilege escalation attempt</li></ul>";
+          break;
+        case 2:
+          text = "<h2>Real-Time ML Monitoring</h2><p>Logs undergo preprocessing and feature extraction for anomaly detection.</p><p class='highlight'>Detected Breaches:</p><ul><li>Suspicious file transfer</li><li>Unauthorized database access</li></ul>";
+          break;
+        case 3:
+          text = "<h2>Threat Detection & Decision Logic</h2><p>AI flags role violations and access breaches.</p><p class='highlight'>Detected:</p><ul><li>Role Violation: Unauthorized admin login</li><li>Access Breach: External IP login attempt</li></ul>";
+          break;
+        case 4:
+          text = "<h2>Alerting & Notification</h2><p>Real-time alerts sent via Email, Slack, and Incident Response tools.</p><p class='highlight'>Action:</p><ul><li>Session blocked</li><li>API Disabled</li></ul>";
+          break;
+        case 5:
+          text = "<h2>Threat & Detection</h2><p>Reports show where the breaches and threats occurred.</p><p class='highlight'>Breach Points:</p><ul><li>Server 12 - Ransomware detected</li><li>User X - Brute force attack</li></ul>";
+          break;
+        case 6:
+          text = "<h2>Response & Auto Mitigation</h2><p>Automatic blocking, disabling APIs, and patching vulnerabilities.</p><p class='highlight'>Mitigation Actions:</p><ul><li>Patched CVE-2025-1001</li><li>Blocked suspicious IP range</li></ul>";
+          break;
+      }
+      details.innerHTML = text;
+    }
+
+    function showSummarization() {
+      let details = document.getElementById("details");
+      details.innerHTML = "<h2>📊 Real-Time Summarization</h2><p>Live log analysis is running...</p><ul id='liveData'></ul>";
+
+      let counter = 1;
+      setInterval(() => {
+        let liveData = document.getElementById("liveData");
+        let newItem = document.createElement("li");
+        newItem.innerText = "Event " + counter + ": " + generateRandomEvent();
+        liveData.appendChild(newItem);
+        counter++;
+      }, 2000);
+    }
+
+    function generateRandomEvent() {
+      const events = [
+        "Failed login attempt from 192.168.0.12",
+        "Ransomware signature detected",
+        "Brute force attack mitigated",
+        "API call rate exceeded",
+        "Unauthorized database access attempt",
+        "Session hijacking prevented"
+      ];
+      return events[Math.floor(Math.random() * events.length)];
+    }
+  </script>
+
+</script>
